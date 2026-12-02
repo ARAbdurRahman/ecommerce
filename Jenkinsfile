@@ -119,7 +119,7 @@ pipeline {
                     curl --retry 10 \
                          --retry-delay 3 \
                          --retry-connrefused \
-                         -fsS http://localhost:5173/ \
+                         -fsS http://localhost:80/ \
                          -o /dev/null
 
                     echo "Frontend is responding."
