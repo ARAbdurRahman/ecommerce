@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="text-center py-5"><div className="spinner-border text-primary" role="status"/><div className="text-muted mt-2">Loading...</div></div> }
