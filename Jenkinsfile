@@ -19,6 +19,10 @@ pipeline {
         // name used when you initially deployed the app.
         COMPOSE_PROJECT_NAME = 'springreactecommerce'
         COMPOSE_FILE = 'docker-compose.yml'
+        DB_HOST='ecommerce-mysql',
+        DB_PORT='3306',
+        DB_ NAME='hrm',
+        DB_USER='root'
         JWT_SECRET='4CuFig8kPB1WKEKs2Nk+nhjnWJhXuH0ttTMbB5199c8='
     }
 
