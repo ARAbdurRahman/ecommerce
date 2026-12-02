@@ -21,7 +21,7 @@ pipeline {
         COMPOSE_FILE = 'docker-compose.yml'
         DB_HOST='ecommerce-mysql'
         DB_PORT='3306'
-        DB_ NAME='hrm'
+        DB_NAME='hrm'
         DB_USER='root'
         JWT_SECRET='4CuFig8kPB1WKEKs2Nk+nhjnWJhXuH0ttTMbB5199c8='
     }
