@@ -116,11 +116,7 @@ pipeline {
                     docker ps
 
                     echo "Checking frontend response:"
-                    curl --retry 10 \
-                         --retry-delay 3 \
-                         --retry-connrefused \
-                         -fsS http://localhost:80/ \
-                         -o /dev/null
+                    curl --retry 10 --retry-delay 3 --retry-connrefused -fsS http://frontend:80/ -o /dev/null
 
                     echo "Frontend is responding."
                 '''
