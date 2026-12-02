@@ -19,6 +19,7 @@ pipeline {
         // name used when you initially deployed the app.
         COMPOSE_PROJECT_NAME = 'springreactecommerce'
         COMPOSE_FILE = 'docker-compose.yml'
+        JWT_SECRET='4CuFig8kPB1WKEKs2Nk+nhjnWJhXuH0ttTMbB5199c8='
     }
 
     stages {
